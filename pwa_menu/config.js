@@ -1,4 +1,4 @@
-/ [TEMPLATE: ZENTRALE APP-KONFIGURATION]
+// [TEMPLATE: ZENTRALE APP-KONFIGURATION]
 const APP_CONFIG = {
   appName: "Meine PWA Vorlage",       // [TEMPLATE: App-Name]
   storageKey: "meine_pwa_notes_v1",   // [TEMPLATE: Eindeutiger Speicher-Key für Offline-Daten]
