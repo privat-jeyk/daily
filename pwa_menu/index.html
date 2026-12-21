@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <!-- [TEMPLATE: Standard Theme-Farbe] -->
+  <meta name="theme-color" content="#2563eb" id="meta-theme-color">
+  <!-- [TEMPLATE: Seitentitel] -->
+  <title>Meine PWA Vorlage</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="app-header">
+    <h1 id="page-title">Laden...</h1>
+    <div class="header-actions">
+      <button id="install-btn" class="action-btn primary-btn" hidden>📲 Installieren</button>
+      <button id="theme-toggle" class="action-btn" aria-label="Dark Mode umschalten">🌙</button>
+    </div>
+  </header>
+
+  <main class="app-content" id="swipe-area">
+    <!-- TAB 1: Offline-Datenspeicher Beispiel -->
+    <section id="home" class="tab-panel active" role="tabpanel">
+      <!-- [TEMPLATE: Inhalt Tab 1] -->
+      <h2>Offline-Notizen</h2>
+      <p class="subtitle">Alle Einträge bleiben auch ohne Internetverbindung dauerhaft gespeichert.</p>
+      
+      <form id="note-form" class="note-form">
+        <input type="text" id="note-input" placeholder="Neue Notiz eingeben..." required>
+        <button type="submit" class="action-btn primary-btn">Speichern</button>
+      </form>
+
+      <ul id="note-list" class="note-list"></ul>
+    </section>
+
+    <!-- TAB 2 -->
+    <section id="suche" class="tab-panel" role="tabpanel" hidden>
+      <!-- [TEMPLATE: Inhalt Tab 2] -->
+      <h2>Entdecken</h2>
+      <p>Hier kannst du deine Inhalte, Filter oder API-Daten einbauen.</p>
+    </section>
+
+    <!-- TAB 3 -->
+    <section id="profil" class="tab-panel" role="tabpanel" hidden>
+      <!-- [TEMPLATE: Inhalt Tab 3] -->
+      <h2>Profil & Datenverwaltung</h2>
+      <p>Hier kannst du gespeicherte Offline-Daten zurücksetzen.</p>
+      <button id="clear-data-btn" class="action-btn danger-btn" style="margin-top: 1rem;">🗑️ Alle Notizen löschen</button>
+    </section>
+  </main>
+
+  <!-- Die Tabs werden automatisch aus config.js generiert -->
+  <nav class="tab-bar" id="tab-bar" role="tablist"></nav>
+
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
