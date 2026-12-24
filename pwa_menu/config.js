@@ -8,6 +8,7 @@ const APP_CONFIG = {
     // [TEMPLATE: Tab-Navigation anpassen (id muss mit <section id="..."> übereinstimmen)]
     { id: "home", label: "Notizen", title: "Meine Notizen", icon: "📝" },
     { id: "suche", label: "Entdecken", title: "Entdecken", icon: "🔍" },
-    { id: "profil", label: "Profil", title: "Einstellungen", icon: "👤" }
+    { id: "profil", label: "Profil", title: "Einstellungen", icon: "👤" },
+    { id: "schichtplan", label: "Schichtplanl", title: "Schichtplan", icon: "👤" }
   ]
 };

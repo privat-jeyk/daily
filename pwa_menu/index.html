@@ -50,6 +50,30 @@
       <p>Hier kannst du gespeicherte Offline-Daten zurücksetzen.</p>
       <button id="clear-data-btn" class="action-btn danger-btn" style="margin-top: 1rem;">🗑️ Alle Notizen löschen</button>
     </section>
+
+   <section id="schichtplan" class="tab-panel" role="tabpanel" hidden>
+  <h2>Schichtplan &amp; .ics Export</h2>
+  <p>Wähle deine Kalenderwoche sowie die Schichten von Montag bis Sonntag aus und lade die Kalenderdatei herunter.</p>
+
+  <div class="sp-field">
+    <label for="sp-week-select" class="sp-label">Kalenderwoche auswählen:</label>
+    <select id="sp-week-select" class="sp-select"></select>
+  </div>
+
+  <div class="sp-quick-actions">
+    <span class="sp-quick-label">Schnellauswahl (Mo–Fr):</span>
+    <button type="button" class="sp-btn-small" data-shift="FRUEH">Alle Früh</button>
+    <button type="button" class="sp-btn-small" data-shift="FRUEH_D3">Alle D3</button>
+    <button type="button" class="sp-btn-small" data-shift="MITTEL">Alle Mittel</button>
+    <button type="button" class="sp-btn-small" data-shift="SPAET">Alle Spät</button>
+  </div>
+
+  <div id="sp-days-container" class="sp-days-list"></div>
+
+  <button type="button" id="sp-download-btn" class="action-btn" style="margin-top: 1rem;">
+    📅 .ics Datei herunterladen
+  </button>
+</section>
   </main>
 
   <!-- Die Tabs werden automatisch aus config.js generiert -->
