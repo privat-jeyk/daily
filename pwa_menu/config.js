@@ -9,6 +9,6 @@ const APP_CONFIG = {
     { id: "home", label: "Notizen", title: "Meine Notizen", icon: "📝" },
     { id: "suche", label: "Entdecken", title: "Entdecken", icon: "🔍" },
     { id: "profil", label: "Profil", title: "Einstellungen", icon: "👤" },
-    { id: "schichtplan", label: "Schichtplanl", title: "Schichtplan", icon: "👤" }
+    { id: "schichtplan", label: "Schichtplan", title: "Schichtplan", icon: "👤" }
   ]
 };
